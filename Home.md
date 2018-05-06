@@ -8,4 +8,4 @@ The `.scad` files were developed using [OpenSCAD](openscad.org)
 ### STEP BY STEP
 1. Render the print using OpenSCAD software
 2. Export the STL file
-3. Open file in printer software (e.g. Ultimaker Cura) and generate `gcode`
+3. Open file in printer software (e.g. [Ultimaker Cura](https://ultimaker.com/en/products/ultimaker-cura-software) and generate `g-code`
